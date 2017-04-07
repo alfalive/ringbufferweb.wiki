@@ -1,0 +1,1 @@
+Donnerstags: 15.00 Uhr
